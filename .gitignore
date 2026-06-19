@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+credentials.json
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Training outputs (keep checkpoint-68 — required for inference)
+outputs/
+vipra_lora/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
